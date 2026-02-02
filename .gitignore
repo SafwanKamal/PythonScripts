@@ -1,0 +1,7 @@
+# API keys / secrets
+*_key.py
+*secrets*.py
+.env
+secrets.py
+__pycache__/
+*.pyc
